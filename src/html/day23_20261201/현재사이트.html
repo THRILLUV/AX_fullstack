@@ -1,0 +1,71 @@
+<!-- 현재사이트.html
+ 단축키
+   기본 구조를 만들수 있다.
+   ! 하고 엔터 기본구조 생성해줌
+
+   HTML 규칙이 나오게 된 이유?
+    - 사람마다 각각 문서를 작성하면 그 사람이 만든 규칙
+      화면에 보여줘야된다. 그걸 해석하는 프로그램
+    - 그러면 전세계 사람들이 표준 규칙
+      어느 브라우저든 똑같이 제목/문단/링크의 역할
+      사용할 수있다.
+-->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <!-- 인코딩  -->
+    <meta charset="UTF-8">
+
+    <!-- 들어온 화면 기기 너비를 자동으로 맞춰준다
+      화면 크기 설정 자동으로 해준다 (반응형)-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- 검색결과 페이지설명 문구 -->
+    <meta name="description" content="HTML 처음 배움">
+
+    <title>Document</title>
+</head>
+<body>
+    <!--  이 태그가 어떤 역할을 하지? -->
+    <h1>HTML 태그들</h1>
+    <h2>이미지태그h2</h2>
+    <p> 이미지나 간단한 gif img 태그를 이용해서 화면에 보이게</p>
+
+    <a href="https://namu.wiki/w/%EC%B9%B4%EB%A6%AC%EB%82%98">
+        <img width="300"
+             heigh="300"
+             src="https://www.sportschosun.com/article/html/2026/11/29/2026112901001774200164261_w.jpg">
+    </a>
+    
+
+
+
+    <br><br><br><br>
+    <h2>다른 페이지로 이동하는 태그</h2>
+    <p>인터넷을 사용할 때 규칙 - 문서를 주고받는 규칙(http)</p>
+    <a href="https://www.naver.com/">네이버로가기</a>
+    <a href="">구글로바로가기</a>
+
+    <!-- 페이지 이동을 할 때 내 정보가 보일 수있다 -->
+    <a href="https://github.com"
+       target="_blank"
+       rel="noopener noreferrer">GitHub</a>
+
+
+    <br><br><br><br>
+    <h2>강조하는 태그들</h2>
+    <p>제출 마감은 <strong>금요일 6까지</strong> 입니다</p>
+    <p><mark>신규</mark> 기능이 추가 되었습니다!</p>
+
+    <p>CSS 디자인으로 수정도 가능하다!</p>
+
+
+
+</body>
+
+<body>
+    <h1>연습2로 이동하기</h1>
+    <a href="pages/연습2.html">연습2로 이동하기</a>
+    <a herf="https://www.sportschosun.com/article/html/2026/11/29/2026112901001774200164261_w.jpg" target="_blank">이미지로 이동하기</a>
+</body>
+</html>

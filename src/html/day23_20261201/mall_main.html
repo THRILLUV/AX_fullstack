@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>쇼핑몰 메인</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f8f9fa; }
+    .banner { width: 100%; display: block; height: auto; max-height: 400px; object-fit: cover; }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 16px;
+      padding: 24px;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+    .products img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1000 / 700;
+      object-fit: cover;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,.1);
+      transition: transform .2s;
+    }
+    .products img:hover { transform: scale(1.03); }
+    @media (max-width: 640px) {
+      .products { grid-template-columns: repeat(2, 1fr); gap: 12px; padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <img class="banner" src="https://picsum.photos/id/1015/1000/700" alt="할인 배너" width="1000" height="700">
+  <div class="products">
+    <img src="https://picsum.photos/id/1/1000/700" alt="상품 1" loading="lazy" width="1000" height="700">
+    <img src="https://picsum.photos/id/10/1000/700" alt="상품 2" loading="lazy" width="1000" height="700">
+    <img src="https://picsum.photos/id/20/1000/700" alt="상품 3" loading="lazy" width="1000" height="700">
+    <img src="https://picsum.photos/id/30/1000/700" alt="상품 4" loading="lazy" width="1000" height="700">
+    <img src="https://picsum.photos/id/40/1000/700" alt="상품 5" loading="lazy" width="1000" height="700">
+    <img src="https://picsum.photos/id/50/1000/700" alt="상품 6" loading="lazy" width="1000" height="700">
+    <img src="https://picsum.photos/id/60/1000/700" alt="상품 7" loading="lazy" width="1000" height="700">
+    <img src="https://picsum.photos/id/70/1000/700" alt="상품 8" loading="lazy" width="1000" height="700">
+    <img src="https://picsum.photos/id/80/1000/700" alt="상품 9" loading="lazy" width="1000" height="700">
+    <img src="https://picsum.photos/id/90/1000/700" alt="상품 10" loading="lazy" width="1000" height="700">
+    <img src="https://picsum.photos/id/100/1000/700" alt="상품 11" loading="lazy" width="1000" height="700">
+    <img src="https://picsum.photos/id/110/1000/700" alt="상품 12" loading="lazy" width="1000" height="700">
+    <img src="https://picsum.photos/id/120/1000/700" alt="상품 13" loading="lazy" width="1000" height="700">
+    <img src="https://picsum.photos/id/130/1000/700" alt="상품 14" loading="lazy" width="1000" height="700">
+  </div>
+</body>
+</html>
+
+<!--
+  src : 이미지 주소
+  alt : 이미지에 대한 설명 (상품명 명확하지 않는다 수정)
+  width, height : 설정확인
+  loading, : 적절하게 들어갔는지 확인
+        - 이미지에 가까워지면 (스크롤)
+  fetchpriority="high" 속성
+    - 첫 화면 이미지는 제일 먼저 받기-->
