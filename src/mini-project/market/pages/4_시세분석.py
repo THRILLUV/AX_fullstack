@@ -3,6 +3,8 @@ import streamlit as st
 
 from 공통 import DB연결, 로그인확인, 모델학습
 
+st.set_page_config(page_title="시세 분석", layout="centered")
+
 st.title("시세 분석")
 
 회원 = 로그인확인()

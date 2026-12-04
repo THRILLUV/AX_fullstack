@@ -1,0 +1,66 @@
+<!-- 박스모델.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        /* 브라우저 마다 똑같은 규칙 초기화 */
+        *{
+            margin: 0;
+            padding: 0;
+
+            /* 브라우저마다 패딩과 마진을 계산하는 방법 */
+            /* 너비를 계산할 때 너비 안에서 패딩과 마진을 계산해서
+            최종 너비를 주어라 */
+            box-sizing: border-box;
+        }
+
+        .box{
+            display: inline-block;
+
+            width: 200px;
+            height: 200px;
+
+            /* margin: 20px; */
+            padding: 20px;
+
+            /* 테스트용 테두리 */
+            border: 1px solid red;
+        }
+
+        .pink{
+            background-color: pink;
+        }
+        .blue{
+            background-color: blue
+        }
+    </style>
+</head>
+<body>
+    <h1>박스모델</h1>
+
+    <div class="box pink"></div>
+
+    <div class="box blue"></div>
+
+
+    <hr>
+    <br><br><br><br><br>
+
+
+    <p>태그를 놓을 때 구조만 잡기 위해서 블록,인라인</p>
+
+    <span>예전 공간 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;띄우기</span> <br> <img src="data:image/jpeg;base64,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" alt="">
+
+    <h3>위에 처럼 공간을 임의적으로 띄우면 생기는 문제?</h3>
+    <p>브라우저마다 규칙이 달라서 화면이 어긋난다</p>
+    <p>브라우저마다 여백을 계산하는 방법 다르다</p>
+
+    <h3>모든태그4겹의 상자가 있다</h3>
+    <p>안쪽 여백,바깥쪽 여백 4배수 단위로 설정</p>
+
+</body>
+</html>

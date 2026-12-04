@@ -66,19 +66,61 @@ def DB연결():
 
 
 def 로그인확인():
+    사이드바()
     회원 = st.session_state.get("로그인한유저")
     if not 회원:
         st.warning("로그인부터 하세요.")
         st.page_link("main.py", label="로그인 페이지")
         return None
-    if st.button("로그아웃"):
-        st.session_state["로그인한유저"] = None
-        st.switch_page("main.py")
     return 회원
 
-def 모델학습(연결, 색상포함=True):
+def 사이드바():
+    회원 = st.session_state.get("로그인한유저")
+    if not 회원:
+        return
+    st.markdown(
+        """
+        <style>
+        section[data-testid="stSidebar"] {
+            position: relative;
+        }
+        section[data-testid="stSidebar"] [data-testid="stSidebarUserContent"] {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 4.2rem;
+            margin: 0;
+            padding: 0.4rem 0.8rem 0.6rem;
+            overflow: visible;
+            background: var(--secondary-background-color);
+        }
+        section[data-testid="stSidebar"] [data-testid="stHorizontalBlock"] {
+            flex-wrap: nowrap;
+            align-items: center;
+        }
+        section[data-testid="stSidebar"] [data-testid="stHorizontalBlock"] p {
+            white-space: nowrap;
+        }
+        [data-testid="stSidebarNav"] li:first-child {
+            display: none;
+        }
+        </style>
+        """,
+        unsafe_allow_html=True,
+    )
+    with st.sidebar:
+        왼쪽, 오른쪽 = st.columns([1, 1])
+        with 왼쪽.popover(f"{회원[3]} ({회원[1]})"):
+            st.page_link("pages/5_마이페이지.py", label="마이페이지")
+        if 오른쪽.button("로그아웃"):
+            st.session_state["로그인한유저"] = None
+            st.switch_page("main.py")
+
+@st.cache_resource
+def 모델학습(_연결, 색상포함=True):
     # 1. 시세 테이블을 번호 오름차순으로 읽기
-    시세 = pd.read_sql("SELECT * FROM 시세 ORDER BY 번호", 연결)
+    시세 = pd.read_sql("SELECT * FROM 시세 ORDER BY 번호", _연결)
     # 2. X = 사용개월, 박스여부, 색상번호 / y = 가격
     칸 = ["사용개월", "박스여부"]
     if 색상포함:
@@ -108,11 +150,11 @@ def 적정가격예측(모델, 사용개월, 박스여부, 색상번호):
         예측 = 10000
     return 예측
 
-def 판정하기(가격, 예측가격):
+def 판정하기(가격, 예측가격, 기준=0.1):
     차이율 = (가격 - 예측가격) / 예측가격
-    if 차이율 >= 0.1:
+    if 차이율 >= 기준:
         등급 = "비쌈"
-    elif 차이율 <= -0.1:
+    elif 차이율 <= -기준:
         등급 = "저렴"
     else:
         등급 = "적정"
@@ -121,5 +163,15 @@ def 판정하기(가격, 예측가격):
 
 if __name__ == "__main__":
     연결, 커서 = DB연결()
-    커서.execute("SELECT COUNT(*) FROM 시세")
-    print("시세 건수:", 커서.fetchone()[0])
+    목록 = pd.read_sql("""
+        SELECT 판매글.글번호, 판매글.제목, 판매글.가격, 판매글.예측가격,
+               회원.이름, 판매글.상태,
+               datetime(판매글.작성시간, '+9 hours') AS 작성시간,
+               COUNT(찜.찜번호) AS 찜수
+        FROM 판매글
+        JOIN 회원 ON 판매글.회원번호 = 회원.회원번호
+        LEFT JOIN 찜 ON 찜.글번호 = 판매글.글번호
+        GROUP BY 판매글.글번호
+        ORDER BY 판매글.작성시간 DESC
+    """, 연결)
+    print(목록.to_string(index=False))

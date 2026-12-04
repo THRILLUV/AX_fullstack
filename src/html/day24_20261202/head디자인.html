@@ -1,0 +1,74 @@
+<!-- head디자인.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- style태그 디자인 설정 -->
+    <style>
+        /*
+        ;(마침표)
+        누구{
+            어떤디자인: 어떤 값;
+        }
+        */
+        #세번째p태그{
+            color: blue;
+        }
+
+        #다섯번째p태그{
+            background-color: #000000;
+            color: rgb(255, 0, 0);
+            font-size: 30px;
+            font-weight: bold;
+        }
+        #li4{
+            color: red;
+            font-size: 25px;
+            font-weight: bold;
+        
+        }
+
+        #l14:hover{
+            /*마우스가 태그 위에 올라가면 배경색 변경*/
+            background-color: pink;
+        }
+        
+    </style>
+
+</head>
+<body>
+    <p>1</p>
+    <p class="두번째p태그">2</p>
+    <p id="세번째p태그">3</p>
+    <p>4</p>
+    <p id="다섯번째p태그">5</p>
+
+    <br>
+    <hr>
+
+    <ul>
+        <li>마라탕</li>
+        <li>곱창전골</li>
+        <li>김치삼겹살</li>
+        <li id="li4">족발,막국수</li>
+
+
+    </ul>
+    
+
+
+    <h1>CSS - 선택자(selector)</h1>
+    <p>어떤 태그를 선택 디자인(꾸밀지) 선택하는 것!</p>
+
+    <h2>CSS (꾸밀때) 핵심 3가지</h2>
+    <ul>
+        <li>누구를? (어떤 태그)</li>
+        <li>어떤디자인? (배경? 폰트? 테두리?)</li>
+        <li>어떻게 값을 줄까?</li>
+
+    </ul>
+</body>
+</html>

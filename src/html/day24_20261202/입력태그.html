@@ -1,0 +1,93 @@
+<!-- 입력태그 -->
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <!-- 인코딩 설정 -->
+    <meta charset="UTF-8">
+    <!-- 반응형 설정 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>입력태그</title>
+</head>
+<body>
+    <h1> 입력 태그 확인하기</h1>
+
+    <h2>드롭다운</h2>
+    <p>누르면 보기가 쭉 펼쳐지는 선택창(하나만)</p>
+    <select>
+        <option> 아메리카노 </option>
+        <option> 카페라떼 </option>
+        <option> 카페모카 </option>
+        <option> 카라멜마키아토 </option>
+
+
+
+    </select>
+
+    <h2> 여러 줄 입력</h2>
+    <p> 여러 줄 입력할 수 있음</p>
+    <textarea placeholder="여러 줄 입력해주세요"></textarea>
+
+    
+
+
+
+    <h2>file 파일올리기</h2>
+    <p> 파일을 올릴 수 있음</p>
+    <input type="file" accept="image/*" multiple>
+
+
+    
+
+    <h2>date 날짜</h2>
+    <p> 달력이 나와서 날짜를 고를 수 있음</p>
+    <input type="date" placeholder="날짜를 입력해주세요"
+           min="1900-01-01" max="3026-12-31">
+
+
+    <p>오늘부터 30일 이내 예약</p>
+    <input type="date">
+
+    <p>time 시간에 관련된 태그</p>
+
+    <p> 30분단위 10분 단위 초단위 시간을 고를 수 있음</p>
+    <input type="time">
+
+    <p> 날짜와 시간을 동시에</p>
+    <input type="datetime-local">
+
+
+
+
+
+
+    <h2> 슬라이더 </h2>
+    <p> 막대를 끌어서 대략적인 값을 고른다/p>
+    <input type="range" min="0" 
+    max="100" step="5" value="50">
+
+
+
+
+
+
+    <h2>숫자버튼</h2>
+    <p> 숫자만 들어가고 버튼 위아래 누르면 숫자가 입력된다.</p>
+    <p> 장바구니 수량: 재고만큼만</p>
+    <input type="number" placeholder="숫자를 입력해주세요"
+    min="0" max="100" step="5" value="50">
+    
+    <p> 카드번호, 인증번호</p>
+    <input type="text"
+            inputmode="numeric" placeholder="카드번호를 입력해주세요"
+            autocomplete="one-time-code">
+
+
+    <hr>
+    <br>
+    <h2> 검색창 </h2>
+    <p> 생긴건 text와 같지만 입력하면 x지우기 버튼이 생긴다.</p>
+    <p> 모바일에서는 엔터가 돋보기 키로 바뀜</p>
+    <input type="search" placeholder="검색어를 입력해주세요">
+</body>
+</html>

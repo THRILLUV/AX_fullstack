@@ -1,0 +1,93 @@
+<!-- 메뉴박스.htmml -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        /* 브라우저 초기화 */
+        *{
+            margin: 0;
+            padding: 0;
+
+            box-sizing: border-box;
+        }
+
+        .menu-section{
+
+            padding: 20px;
+            margin: 20px;
+
+            /* 테스트 선 */
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .menu-section h3{
+            /* margin: 20px;   */
+            margin-bottom: 20px;
+        }
+        .menu-section hr{
+            margin-bottom: 20px;
+        }
+        .menu-section input{
+            margin-right: 30px;
+        }
+
+        .menu-search-box{
+
+            width: 220px;
+            margin-left: 20px;
+
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .menu-search-box input{
+            padding: 10px;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- 화면 전체를 묶었다 -->
+    <div id="wrap">
+
+        <header>메뉴 검색창</header>
+
+        <main>
+
+
+
+
+            <div class="menu-section">
+                <h3>메뉴검색</h3>
+                <div class="menu-search-box">
+                    <input type="text">
+                    <span>🔎</span>
+                </div>
+                <hr>
+                <input type="checkbox" name="" > 커피
+                <input type="checkbox" name="" > 티
+                <input type="checkbox" name="" > 아이스
+                <input type="checkbox" name="" > 쉐이크
+                <input type="checkbox" name="" > 빵
+                <input type="checkbox" name="" > 차
+                <input type="checkbox" name="" > 주스
+            </div>
+
+
+
+
+        </main>
+
+        <footer>
+            회사소개,이용약관,지침,고객센터전화번호
+        </footer>
+    </div>
+</body>
+
+</html>

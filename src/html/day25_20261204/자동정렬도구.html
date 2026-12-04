@@ -1,0 +1,86 @@
+<!-- 자동정렬도구.html -->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .kakao{
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+
+            padding:20px;
+            margin: 10px 20px;
+
+            border: 1px solid #ccc;
+            border-radius: 5px;
+    
+        }
+
+        .kakao img{
+            width: 50px;
+            height: 50px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .kakao-left-inner{
+            display: flex;
+                gap: 10px;
+        }
+
+        /* 이미 배지 */
+        #msg-count{
+            background-color: red;
+            text-align: center;
+            color: white;
+            border-radius: 20px;;
+        }
+    </style>
+</head>
+<body>
+    <h1>flex (정렬도구)</h1>
+
+    <div class="kakao">
+        
+        <div class="kakao-left-inner">
+            <img src="https://th.bing.com/th/id/OIP.wmrdxdKWpi50ibvc2YVkbwHaEK?w=419&h=236&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" alt="라이언">
+       
+    
+            <div class="kakao-left-inner-name">
+                <h3>김코딩</h3>
+                <p>오늘 어땟음?</p>
+            </div>
+        </div>
+
+            <div class="kakao-time">
+                <p>2:11</p>
+                <p id="msg-count">2</p>
+            </div>
+        </div>
+    </div>
+
+
+
+    <hr>
+    <br><br><br><br><br>
+    <p>자동 줄맞춤 도구! - 가로 정렬, 세로 정렬!</p>
+    <p>화면의 크기가 변경되도 안에 있는 태그들이 자동으로 맞춤</p>
+
+    <ul>
+        <li>방향이 바뀌면 묶는다</li>
+        <li>같이 움직이는 것 끼리 묶는다</li>
+        <li>반복되는 단위를 묶는다</li>
+    </ul>
+
+</body>
+</html>

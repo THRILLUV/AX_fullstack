@@ -1,18 +1,16 @@
 import streamlit as st
 
-from 공통 import DB연결
+from 공통 import DB연결, 사이드바
 
-st.set_page_config(page_title="중고 이어폰 마켓")
-st.title("중고 이어폰 마켓")
-
-
-연결, 커서 = DB연결()
+st.set_page_config(page_title="중고 이어폰 마켓", layout="centered")
 
 if st.session_state.get("로그인한유저"):
-    st.write(f"{st.session_state['로그인한유저'][3]}님 로그인 중")
-    if st.button("로그아웃"):
-        st.session_state["로그인한유저"] = None
-        st.rerun()
+    st.switch_page("pages/1_판매글목록.py")
+
+st.title("중고 이어폰 마켓")
+
+연결, 커서 = DB연결()
+사이드바()
 
 탭1, 탭2 = st.tabs(["로그인", "회원가입"])
 

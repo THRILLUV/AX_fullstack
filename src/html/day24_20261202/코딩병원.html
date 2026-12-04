@@ -1,0 +1,229 @@
+<!-- 코딩병원 -->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>코딩병원</title>
+</head>
+<body>
+    <h1> 코딩병원 </h1>
+    <p>
+        우리 동네 가정의학 전문 병원.
+        <span><strong>온라인 예약시 대기 없이 진료</strong></span>
+    </p>
+    <hr>
+    <p> 공지 : 12월 25일 성탄절 휴진합니다.</p>
+
+    <img src="img/코딩병원.jpg" alt="코딩병원"
+         width="1200" height="400">
+
+    <p> 코딩병원은 코딩을 도와주는 병원입니다. </p>
+
+    <hr>
+    <h2> 진료 시간</h2>
+    <ul>
+        <li> 오전 10:00 - 오후 6:00 <span>(점심시간 13:00 - 14:00)</span></li>
+        <li> 토요일 : 09:00 - 13:00</li>
+        <li> 일요일 공휴일 : <strong>휴진</strong></li>
+    </ul>
+
+    <hr>
+    <h2> 의료진 소개</h2>
+
+    <h3> 내과 - 이내과 원장</h3>
+    <img src="img/내과.jpg" alt="이내과"
+         width="300" height="200">
+    <p> <strong>   하버드 대학교 의대 졸업 </strong> </p>
+    <ul>
+        <li>감기</li>
+        <li>고혈압</li>
+        <li>당뇨</li>
+        <li>심장병</li>
+    </ul>
+    <p> 다양한 질환을 진료 </p>
+    <hr>
+
+    <h3> 외과 - 박외과 원장</h3>
+    <img src="img/외과.jpg" alt="박외과"
+         width="300" height="200">
+    <p> <strong>   옥스포드 대학교 의과대학 외과 전문의 </strong> </p>
+    <ul>
+        <li>봉합</li>
+        <li>골절</li>
+        <li>관절염</li>
+        <li>뼈 질환</li>
+    </ul>
+    <p> 다양한 질환을 진료 </p>
+    <hr>
+
+    <h3> 이비인후과 - 이비인 원장</h3>
+    <img src="img/이비인후과.jpg" alt="이비인후과"
+         width="300" height="200">
+    <p> <strong>   고구려대학교 의과대학 중퇴 </strong> </p>
+    <ul>
+        <li>감기</li>
+        <li>비염</li>
+        <li>천식</li>
+        <li>폐렴</li>
+    </ul>
+    <p> 다양한 질환을 진료 </p>
+    <hr>
+
+    <h3> 정형외과 - 박정형 원장</h3>
+    <img src="img/정형외과.jpg" alt="정형외과"
+         width="300" height="200">
+    <p> <strong>   한국철도대학 철도정비 졸업 </strong> </p>
+    <ul>
+        <li>골절</li>
+        <li>관절염</li>
+        <li>뼈 질환</li>
+    </ul>
+    <p> 비전공자이지만 실력은 확실히 보장합니다</p>
+
+    <hr>
+    <h2>예약 방법</h2>
+    <ol>
+        <li> 환자 정보를 입력한다</li>
+        <li> 진료과와 날짜, 시간을 고른다</li>
+        <li> 증상을 체크하고 자세히 적는다</li>
+        <li> 동의 항목을 체크하고 예약하기를 누른다</li>
+        <li> 문자로 예약 확정 안내를 받는다</li>
+    </ol>
+
+    <hr>
+    <h2>온라인 예약</h2>
+    <p>* 표시는 필수 입력입니다.</p>
+
+    <h3>1. 환자 정보</h3>
+    <span><strong>* 이름            </strong></span><input type="text" name="이름" placeholder="홍길동">
+    <br>
+    <br>
+    <span><strong>* 생년월일            </strong></span><input type="date" name="생년월일"
+        min="1900-01-01" max="2026-12-31"> <br>
+    <br>
+    <span><strong>* 성별  </strong></span><span>남</span><input type="radio" name="성별" value="남">
+    <span>여</span><input type="radio" name="성별" value="여"> <br>
+    <br>
+    <span><strong>* 이메일  </strong></span><input type="email" name="이메일" placeholder="example@example.com"> <br>
+    <br>
+
+    <h3>2. 진료 정보</h3>
+
+    <p> 진료 구분 * </p>
+    <input type="radio" name="진료 구분" value="초진">
+    <label for="초진">일반 진료</label>
+    <input type="radio" name="진료 구분" value="재진">
+    <label for="재진">재진</label>
+    <br>
+    <br>
+
+    <label for="진료과">진료과</label>
+    <select id="진료과" name="진료과">
+        <option value="내과">내과</option>
+        <option value="외과">외과</option>
+        <option value="이비인후과">이비인후과</option>
+        <option value="정형외과">정형외과</option>
+    </select>
+
+    <br>
+    <br>
+
+    <span>담당 의사</span>
+    <select id="담당 의사" name="담당 의사">
+        <option value="선택">지정 안 함</option>
+        <option value="이내과">이내과</option>
+        <option value="박외과">박외과</option>
+        <option value="이비인">이비인</option>
+        <option value="박정형">박정형</option>
+    </select>
+    <br>
+    <br>
+
+    <span>예약 날짜</span>
+    <input type="date" name="예약 날짜" min="2026-12-01" max="2026-12-31">
+    <br>
+    <br>
+
+    <span>예약 시간</span>
+    <input type="checkbox" name="예약 시간" value="오전">
+    <label for="오전">10시 30분</label>
+    <input type="checkbox" name="예약 시간" value="오후">
+    <label for="오후">14시 30분</label>
+    <input type="checkbox" name="예약 시간" value="저녁">
+    <label for="저녁">17시 30분</label>
+    <br>
+    <p><strong>* 예약 시간은 30분 단위로 선택할 수 있습니다.</strong></p>
+    <br>
+    <h3>3. 증상</h3>
+    <p>해당하는 증상을 모두 고르세요</p>
+    <ul>
+        <li><input type="checkbox" name="증상 1" value="감기">감기</li>
+        <li><input type="checkbox" name="증상 1" value="비염">비염</li>
+        <li><input type="checkbox" name="증상 1" value="천식">천식</li>
+        <li><input type="checkbox" name="증상 1" value="고열">고열</li>
+        <li><input type="checkbox" name="증상 1" value="두통">두통</li>
+        <li><input type="checkbox" name="증상 " value="감기">감기</li>
+    </ul>
+
+    <p><strong>* 통증 정도 (0 ~ 100)</strong></p>
+    <span>안 아픔  (0)</span><input type="range" name="통증 정도">
+    <span>아픔(100)</span><value="0" min="0" max="100">
+    <br>
+
+
+    <p>증상 상세</p>
+    <textarea name="증상 상세" placeholder="증상을 상세히 적어주세요" size="30x10"></textarea>
+    <br>
+    <br>
+    <input type="submit" value="예약하기"> <input type="reset" value="초기화"> <br>
+    <br>
+    <p>복용중인 약</p>
+    <input type="text" name="복용중인 약" placeholder="복용중인 약을 적어주세요">
+    <br>
+    <br>
+
+    <p>이전 진료 기록 첨부</p>
+
+    <input type="file" name="이전 진료 기록 첨부" accept="image/*,pdf">
+    <p>이미지 파일(.jpg, .png) 또는 PDF 파일만 첨부할 수 있습니다.</p>
+    <br>
+
+    <h3>알림 및 동의</h3>
+    <p>예약 알림 받을 방법</p>
+    <input type="checkbox" name="문자" value="문자">
+    <label for="문자">문자</label>
+    <input type="checkbox" name="이메일" value="이메일">
+    <label for="이메일">이메일</label>
+    <br>
+    <br>
+
+    <hr>
+    <input type="checkbox" name="[필수] 개인정보 수집 및 이용 동의" value="동의"><span>[필수] 개인정보 수집 및 이용 동의</span><br>
+    <br>
+
+    <input type="checkbox" name="[선택] 건강검진 이벤트 안내를 받겠습니다." value="동의"><span>[선택] 건강검진 이벤트 안내를 받겠습니다.</span><br>
+    <br>
+
+    <input type="checkbox" name="[선택] 마케팅 활용 동의" value="동의"><span>[선택] 마케팅 활용 동의</span><br>
+    <br>
+
+    <input type="submit" value="예약하기"> <input type="reset" value="초기화">
+    <br>
+    <br>
+    <h3>오시는 길</h3>
+    <ul>
+        <li>주소 : 서울특별시 강남구 신사동 123-456</li>
+        <li>전화 : 02-1234-5678</li>
+        <li>이메일 : coding@coding.com</li>
+        <li>오시는 길 : 지하철 1호선 신사역 3번 출구</li>
+        <li><a href="https://naver.com" target="_blank">네이버 지도에서 보기</a></li>
+    </ul>
+    <br>
+    <br>
+    <img src="img/코딩병원약도.jpg" alt="코딩병원약도"
+         width="700" height="400">
+
+    <p><a href="javascript:window.scrollTo(0,0);"><strong>페이지 맨 위로 이동하기</strong></a></p>
+</body>
+</html>
